@@ -1,6 +1,6 @@
 # Varèse Kamkan Ngameni
 
-Étudiant en MSc 1 à l'ECE Paris. Je m'intéresse au développement logiciel, à la cybersécurité et à l'IA appliquée à la cybersécurité.
+Étudiant en MSc 1 Data Management & IA à l'ECE Paris. Je m'intéresse au data management, à l'IA, à l'IT et au développement logiciel.
 
 ## Langages et outils
 
