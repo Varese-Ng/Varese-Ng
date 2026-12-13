@@ -11,6 +11,10 @@
 
 **[AIPM](https://github.com/AIPM-ECE/AIPM)** : assistant conversationnel IA pour les étudiants en gestion de projet, avec une architecture RAG.
 
+**[fall-detection-iot](https://github.com/Varese-Ng/fall-detection-iot)** : détection de chute en temps réel avec un ESP32-S3 et un MPU6050, alertes MQTT vers un Raspberry Pi et dashboard Python (chef de projet).
+
+**[autoloc-api](https://github.com/Varese-Ng/autoloc-api)** : API REST de location de véhicules en Java et Spring Boot, avec MySQL.
+
 **[ProjetGit](https://github.com/Varese-Ng/ProjetGit)** : base de projet web (HTML et CSS) pour apprendre la gestion de versions avec Git.
 
 **[C_FizzBuzz](https://github.com/Varese-Ng/C_FizzBuzz)** : projet C géré avec Git et GitHub (branches, pull requests, branches protégées).
