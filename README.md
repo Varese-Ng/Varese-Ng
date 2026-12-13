@@ -1,16 +1,19 @@
-## Hi there 👋
+# Varèse Kamkan Ngameni
 
-<!--
-**Varese-Ng/Varese-Ng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiant en MSc 1 à l'ECE Paris. Je m'intéresse au développement logiciel, à la cybersécurité et à l'IA appliquée à la cybersécurité.
 
-Here are some ideas to get you started:
+## Langages et outils
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino%20%2F%20ESP32-00878F?style=for-the-badge&logo=arduino&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+
+## Projets
+
+**[AIPM](https://github.com/AIPM-ECE/AIPM)** : assistant conversationnel IA pour les étudiants en gestion de projet, avec une architecture RAG.
+
+**[ProjetGit](https://github.com/Varese-Ng/ProjetGit)** : base de projet web (HTML et CSS) pour apprendre la gestion de versions avec Git.
+
+**[C_FizzBuzz](https://github.com/Varese-Ng/C_FizzBuzz)** : projet C géré avec Git et GitHub (branches, pull requests, branches protégées).
+
+## Me contacter
+
+[LinkedIn](https://www.linkedin.com/in/varese-kamkan-72a583212/)
